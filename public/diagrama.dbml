@@ -1,0 +1,16 @@
+Table configuraciones {
+    id int [pk,increment] //Primary key
+    nombre varchar
+    descripcion varchar 
+    direccion varchar
+    telefono varchar
+    divisa varchar
+    correo_elctronico varchar
+    web varchar
+    logo varchar
+}
+
+Table gestiones {
+    id int [pk, increment]
+    nombre varchar
+}
